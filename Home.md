@@ -1,1 +1,1 @@
-Welcome to the Group-8-Project wiki!
+<h1 align="center">Data Trough</h1>
