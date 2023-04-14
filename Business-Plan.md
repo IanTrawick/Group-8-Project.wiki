@@ -65,5 +65,31 @@ List of VCs or Angel Investors that might invest in our company:
 ***
 
 # Strategy
-## Competitor: Tableau
-## OKR
+
+## Biggest Competitor: Tableau (https://www.tableau.com/)
+Tableau is a data analytics company that focuses on improving business intelligence using intuitive visual analytics. They target mid-sized to large-sized organizations from various industries. Their clients include Chipotle, Lenovo, Verizon, Feeding America, etc. Their business plan uses tiered-monthly subscriptions, which allows their clients to pick a plan that best suits their needs. 
+We plan to take ideas from Tableau’s monthly subscription service, their highly accessible UI, and their Datafam community.
+
+## How are we different from other companies in the field?
+We are different from our competitors by specifically targeting smaller businesses as our client base. We also plan to make our UI more intuitive compared to Tableau because we are targeting smaller businesses.
+
+## OKRs (Objectives)
+* Reach 100000 subscribers in 5 years
+    * Get 1000 subscribers in the first quarter of year 1
+    * Reach a growth rate of 28% subscribers quarterly
+    * Advertise to 300000 possible clients through online advertisements
+
+* Increasing Client Retention
+    * Keep 70% of trial users by year 4
+    * Establish a loyalty program by year 2 
+    * Achieve a 50% loyalty program membership rate by year 4
+
+* Achieve a customer satisfaction rate of 85% for the User Experience by year 5
+    * Expand the frontend engineering team by 60% between year 2 and year 3
+    * During the first year, respond to and/or fix 85% of tickets regarding client problems with the UI
+    * Survey 10% of clients twice every year, and get an average of 85% satisfaction by year 3
+
+* Cementing Brand Recognition
+    * 1800 out of 2000 random potential clients must recognize the brand at the end of year 1
+    * Hire a full-fledged marketing and advertising team by year 3
+    * Invest 10% of our budget into neuromarketing
