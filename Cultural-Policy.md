@@ -11,4 +11,4 @@ We hold ourselves accountable to be consistent in our services and values as wel
 # Motivation:
 We want our team to build a close relationship with our clients. We do not want our clients to feel as if we are just business partners, we want them to succeed and we want to help them. Great ideas can come from anywhere, regardless of individual differences, that is why we want to be inclusive not only to our client base but also to our own employees. 
 # Summary:
-### Affordable, Accessible, Transparent, Reliable, Customer connected
+Affordable, Accessible, Transparent, Reliable, Customer connected
