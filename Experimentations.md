@@ -1,4 +1,4 @@
-#100k subscribers
+# 100k subscribers
 We first apply statistical regression on our subscriber count data quarterly in order to make predictions on the number of subscribers we are expected to have in the following quarters until the 5-year mark as well as develop benchmarks for the subscriber counts we should achieve in future quarters to determine if we are on track to hit 100000 by the 5th year.
 Next, we apply different types of targeted ads on various social media and other platforms. We then analyze search engine and social media data online in order to evaluate the effectiveness of online advertising and gauge which forms of advertising work best on which platforms. These analytics will include training a time-series forecasting model on the effectiveness of other advertising campaigns from competing companies such as Tableau to predict the effectiveness of our planned advertising. 
 Lastly, we create a survey with a sample size of at least 5% of our current customer base and offer a free 2-week subscription tier upgrade as incentive in order to maximize participation. The survey consists of 3 parts:
