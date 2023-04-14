@@ -1,10 +1,13 @@
 # Core Items
-## Informed Consent
-DataTrough ensures that our clients, employees, and partners can make informed decisions on what data we can collect from them. We do this by being transparent about what data we will collect from them and how our DataTrough will use it. We will not gather more data than what is necessary for DataTrough to complete its objectives of providing business intelligence to our clients.
-## Confidentiality
-At DataTrough, we promise the highest level of privacy and security for your data and confidentiality for interactions with us. The data we store stays in our systems and is protected with industry-standard encryption to ensure its security. Likewise, your decisions and activity regarding our services do not travel outside our system. We also uphold the same confidentiality to our employees and business partners, so our entire operation retains privacy, security, and confidentiality. 
-## Fair dealing
-DataTrough treats all clients, employees, and partners fairly. We always charge the same amount for the same services and strive to offer the same high quality of service to all customers. Furthermore, we prohibit discrimination on the basis of background, identity, and values both on our clients and partners as well as in our workforce. We also hold ourselves accountable for any shortcomings in upholding these standards.
+* Informed Consent
+    * DataTrough ensures that our clients, employees, and partners can make informed decisions on what data we can collect from them. We do this by being transparent about what data we will collect from them and how our DataTrough will use it. We will not gather more data than what is necessary for DataTrough to complete its objectives of providing business intelligence to our clients.
+
+* Confidentiality
+    * At DataTrough, we promise the highest level of privacy and security for your data and confidentiality for interactions with us. The data we store stays in our systems and is protected with industry-standard encryption to ensure its security. Likewise, your decisions and activity regarding our services do not travel outside our system. We also uphold the same confidentiality to our employees and business partners, so our entire operation retains privacy, security, and confidentiality. 
+
+* Fair dealing
+    * DataTrough treats all clients, employees, and partners fairly. We always charge the same amount for the same services and strive to offer the same high quality of service to all customers. Furthermore, we prohibit discrimination on the basis of background, identity, and values both on our clients and partners as well as in our workforce. We also hold ourselves accountable for any shortcomings in upholding these standards.
+
 # Ethics Board 
 ## Edward Snowden
 <img src="https://api.time.com/wp-content/uploads/2014/07/459251261.jpg" width="150" align="left"/> Edward Snowden was a subcontractor for the NSA. He is well-known as a whistleblower for collecting and making public top-secret data that the NSA gathered by monitoring American citizens. He collected data on practices the NSA used that he found invasive and disturbing.
