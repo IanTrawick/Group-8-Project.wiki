@@ -1,4 +1,5 @@
-# Core Values
+<h1 align="center"> Core Values </h1>
+
 We want businesses to have our company as the first thing that comes to mind when looking for a way to get into business intelligence through visual data analytics. We also want our clients to stay with us through their growth as a business.
 
 * Accessible
@@ -13,7 +14,14 @@ We want businesses to have our company as the first thing that comes to mind whe
 * Reliable
     * We hold ourselves accountable to be consistent in our services and values as well as do whatever we can to aid the success of our clients. Furthermore, we only use the best available security measures to ensure your data is safe with us and we take it upon ourselves to prevent any mishandling to occur.
 
-# Motivation:
-We want our team to build a close relationship with our clients. We do not want our clients to feel as if we are just business partners, we want them to succeed and we want to help them. Great ideas can come from anywhere, regardless of individual differences, that is why we want to be inclusive not only to our client base but also to our own employees. 
-# Summary:
-Affordable, Accessible, Transparent, Reliable, Customer connected
+*************************************
+
+<h1 align="center"> Motivation </h1>
+
+* We want our team to build a close relationship with our clients. We do not want our clients to feel as if we are just business partners, we want them to succeed and we want to help them. Great ideas can come from anywhere, regardless of individual differences, that is why we want to be inclusive not only to our client base but also to our own employees. 
+
+*************************************
+
+<h1 align="center"> Summary </h1>
+
+* Affordable, Accessible, Transparent, Reliable, Customer connected
