@@ -3,13 +3,15 @@
 <p align="center"> Riding Waves Trough to Crest </p>
 
 ********************************
+<ul>
+<li><h2><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Business-Plan"> Business Plan </a></h2></li>
+    <ul>
+    <li><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Business-Plan#-long-term-vision-statement-"> Long Term Vision Statement </a></li>
+    </ul>
 
-<h2><a href="https://github.com/IanTrawick/Group-8-Project/blob/main/README.md"> READ ME </a></h2>
+<li><h2><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Cultural-Policy"> Cultural Policy </a></h2></li>
 
-<h3><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Business-Plan"> Business Plan </a></h3>
+<li><h2><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Ethics-Policy"> Ethics Policy </a></h2></li>
 
-<h3><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Cultural-Policy"> Cultural Policy </a></h3>
-
-<h3><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Ethics-Policy"> Ethics Policy </a></h3>
-
-<h3><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Experimentations"> Experimentations </a></h3>
+<li><h2><a href="https://github.com/IanTrawick/Group-8-Project/wiki/Experimentations"> Experimentations </a></h2></li>
+</ul>
