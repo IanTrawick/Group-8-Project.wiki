@@ -94,6 +94,8 @@ We are different from our competitors by specifically targeting smaller business
     * Hire a full-fledged marketing and advertising team by year 3
     * Invest 10% of our budget into neuromarketing
 
+***
+
 <h1 align="center"> Slogan </h1>
 
 <h2 align="center"> Riding Data Waves Trough to Crest </h2>
