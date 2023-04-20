@@ -1,4 +1,5 @@
 <h1 align="center">Core Items</h1>
+
 * Informed Consent
     * DataTrough ensures that our clients, employees, and partners can make informed decisions on what data we can collect from them. We do this by being transparent about what data we will collect from them and how our DataTrough will use it. We will not gather more data than what is necessary for DataTrough to complete its objectives of providing business intelligence to our clients.
 
@@ -9,6 +10,7 @@
     * DataTrough treats all clients, employees, and partners fairly. We always charge the same amount for the same services and strive to offer the same high quality of service to all customers. Furthermore, we prohibit discrimination on the basis of background, identity, and values both on our clients and partners as well as in our workforce. We also hold ourselves accountable for any shortcomings in upholding these standards.
 
 <h1 align="center">Ethics Board</h1> 
+
 ## Edward Snowden
 <img src="https://api.time.com/wp-content/uploads/2014/07/459251261.jpg" width="150" align="left"/> Edward Snowden was a subcontractor for the NSA. He is well-known as a whistleblower for collecting and making public top-secret data that the NSA gathered by monitoring American citizens. He collected data on practices the NSA used that he found invasive and disturbing.
 DataTrough chose Edward Snowden as a member of our ethics board due to his efforts of advocating against invasive data-gathering practices. With “Informed Consent” as one of DataTrough’s core ethics, we strive to use practices that ensure our clients, employees, and partners can make an informed decision on what data they will allow us to collect from them. As someone who has seen different invasive practices in data-gathering, we believe Edward Snowden would be able to provide insights into what we can do to ensure we can collect data ethically.
