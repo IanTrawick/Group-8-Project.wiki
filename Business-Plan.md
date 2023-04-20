@@ -66,7 +66,7 @@ List of VCs or Angel Investors that might invest in our company:
 
 <h1 align="center"> Strategy </h1>
 
-## Biggest Competitor: Tableau (https://www.tableau.com/)
+## Biggest Competitor: <a href="https://www.tableau.com/"> Tableau </a>
 Tableau is a data analytics company that focuses on improving business intelligence using intuitive visual analytics. They target mid-sized to large-sized organizations from various industries. Their clients include Chipotle, Lenovo, Verizon, Feeding America, etc. Their business plan uses tiered-monthly subscriptions, which allows their clients to pick a plan that best suits their needs. 
 We plan to take ideas from Tableau’s monthly subscription service, their highly accessible UI, and their Datafam community.
 
