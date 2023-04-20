@@ -1,4 +1,4 @@
-# Long-Term Vision Statement
+<h1 align="center"> Long-Term Vision Statement </h1>
 
 ## Goals:
 * Establish a strong client base that is spread throughout the United States
@@ -26,7 +26,7 @@ Mission: The company's mission is to help smaller businesses thrive by providing
 
 ***
 
-# External Opportunities
+<h1 align="center"> External Opportunities </h1>
 List of VCs or Angel Investors that might invest in our company:
 
 1. InvestInData (https://www.investindata.ai/)
@@ -40,7 +40,7 @@ List of VCs or Angel Investors that might invest in our company:
 
 ***
 
-# Team
+<h1 align="center"> Our Team </h1>
 
 ## Sean Steven Alcantara
 
@@ -64,7 +64,7 @@ List of VCs or Angel Investors that might invest in our company:
 
 ***
 
-# Strategy
+<h1 align="center"> Strategy </h1>
 
 ## Biggest Competitor: Tableau (https://www.tableau.com/)
 Tableau is a data analytics company that focuses on improving business intelligence using intuitive visual analytics. They target mid-sized to large-sized organizations from various industries. Their clients include Chipotle, Lenovo, Verizon, Feeding America, etc. Their business plan uses tiered-monthly subscriptions, which allows their clients to pick a plan that best suits their needs. 
@@ -93,3 +93,7 @@ We are different from our competitors by specifically targeting smaller business
     * 1800 out of 2000 random potential clients must recognize the brand at the end of year 1
     * Hire a full-fledged marketing and advertising team by year 3
     * Invest 10% of our budget into neuromarketing
+
+<h1 align="center"> Slogan </h1>
+
+<h2 align="center"> Riding Data Waves Trough to Crest </h2>
