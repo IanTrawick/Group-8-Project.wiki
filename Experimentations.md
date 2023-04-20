@@ -11,8 +11,10 @@ Lastly, we create a survey with a sample size of at least 5% of our current cust
 We will analyze which aspects of the service are used more or less frequently than others in comparison to their respective retention rates. The various usage rates of elements of our service for customers with strong and weak retention can be analyzed in order to determine which parts of the service are strong and are able to keep customers as well as which parts are weak and cause the loss of client retention. We will then use this data to deploy improvements or modifications to different parts of the service such as the UI, our customer service system, insights, and more to analyze differences in retention in order to determine whether to keep that specific change or to revert it.
 <h1 align="center">User Satisfaction Rate for the UX of 85%</h1>
 For user satisfaction rate we plan to use a survey to measure the satisfaction rate of potential customers. The survey will have 10 prompts that can be answered by 5 options: Very Dissatisfied, Not Satisfied, Neutral, Satisfied, or Very Satisfied. These options are worth 0, 1, 2, 3, and 4 points respectively. User satisfaction and points are directly proportional. The maximum amount of points is 40, and if a surveyee’s answers add up to 34, then that particular surveyee is satisfied with the UI. The goal is that at least 85% of the surveyees’ points are at least 34.
-<br>
+
+<br/>
 Prompts: 
+
 1. How satisfied are you with the readability of text on the screen?
 2. How satisfied are you with the organization of the user interface?
 3. How satisfied are you with the accessibility of our platform?
