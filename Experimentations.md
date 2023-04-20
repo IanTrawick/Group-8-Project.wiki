@@ -23,5 +23,6 @@ Prompts:
 8. How satisfied are you with how fast our customer support is able to fix your concerns about the platform?
 9. How satisfied are you with our community engagement?
 10. How satisfied are you with self-service resources and documentation?
+
 <h1 align="center">Brand Recognition</h1>
 To analyze the recognition of our brand, we will present a set of company names and logos, including DataTrough’s, to a group of participants. The participants will be asked what brands they can recognize. The experiment will be conducted through social media. The goal for this experiment is that at least 90% of the participants recognize our company brand/logo.
