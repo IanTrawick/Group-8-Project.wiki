@@ -19,7 +19,7 @@ Mission: The company's mission is to help smaller businesses thrive by providing
 * Transparent
 
 ## Key Questions: 
-> These are the guiding questions our company follows. 
+> These are our guiding questions 
 * How can we ensure that our solutions are accessible and affordable to smaller businesses?
 * How can we market the importance of data analytics to smaller businesses?
 * How can we continuously improve our machine learning algorithms to prove more accurate and insightful results for our clients?
