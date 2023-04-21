@@ -45,12 +45,12 @@ List of VCs or Angel Investors that might invest in our company:
 ## Sean Steven Alcantara
 
 <img align="left" src="https://github.com/IanTrawick/Group-8-Project/blob/main/TeamPics/SeanPic.jpg" width="150" alt="Sean's Picture"> Sean is currently finishing his BS Computer Science degree at California State University - East Bay, Hayward campus. He completed his AS Computer Science degree at Chabot College. Sean is proficient in C++ and Python, and he also has some experience in other languages or software such as Java, and Grafana. His interests are in Data Science, and Machine Learning applications for data organization and analysis. Knowing the struggles of a student starting with little to no background in Computer Science, Sean served as a tutor primarily for Computer Science at Chabot College.
-<br /> <br /> <br />
+<br /> <br />
 
 ## Arjun Kumar Iyer
 <img align="left" src="https://github.com/IanTrawick/Group-8-Project/blob/main/TeamPics/ArjunPic.jpg" width="200" alt="Arjun's Picture"> Arjun Kumar is a Freshman Computer Science major at California State University, East Bay (CSUEB). With a strong passion for innovation in technology, Arjun aims to start and run projects that make a positive impact in the field, while also expanding his knowledge and experience. Arjun’s primary fields of interest are machine learning, AI, and cybersecurity, and he is constantly seeking opportunities to learn more about these areas. Arjun’s interest in machine learning was first sparked during his high school years when he wrote a research extended essay on the topic of Comparison Machine Learning algorithms in fraud detection. This experience further solidified his passion for the field and encouraged him to pursue a career in computer science.
 
-<br /> <br /> <br />
+<br /> <br />
 
 ## Jagjot Nijjar
 
