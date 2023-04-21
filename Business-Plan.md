@@ -53,7 +53,7 @@ List of VCs or Angel Investors that might invest in our company:
 
 ## Jagjot Nijjar
 
-<img align="left" src="https://github.com/IanTrawick/Group-8-Project/blob/main/TeamPics/Jagjotpic.jpg" width="150" alt="Jagjot's Picture"> Jagjot is currently studying at CSUEB and is working toward a BS in Computer Science. He primarily works with machine learning in Python, with an emphasis on deep reinforcement learning. Additionally, he has worked with C++, JS, and Java. He looks to work in AI engineering to oversee the development and deployment of DataTrough's models. Having experience from Inspirit AI and several years of programming, he now implements these skills in DataTrough.
+<img align="left" src="https://github.com/IanTrawick/Group-8-Project/blob/main/TeamPics/Jagjotpic.jpg" width="150" alt="Jagjot's Picture"> Jagjot is currently studying at CSUEB and is working toward a BS in Computer Science. He primarily works with machine learning in Python, with an emphasis on deep reinforcement learning. Additionally, he has worked with C++, JS, and Java. He looks to work in AI engineering to oversee the development and deployment of machine learning models. Having experience from Inspirit AI and several years of programming, he now seeks to implement these skills in a career.
 <br /> <br /> <br />
 
 ## Ian Trawick
