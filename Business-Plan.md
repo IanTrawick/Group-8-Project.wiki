@@ -17,6 +17,7 @@ Mission: The company's mission is to help smaller businesses thrive by providing
 * Accessible
 * Affordable
 * Transparent
+* Reliable
 
 ## Key Questions: 
 > These are our guiding questions 
