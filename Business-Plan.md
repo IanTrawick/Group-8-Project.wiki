@@ -98,4 +98,4 @@ We are different from our competitors by specifically targeting smaller business
 
 <h1 align="center"> Slogan </h1>
 
-<h2 align="center"> Riding Data Waves Trough to Crest </h2>
+<h2 align="center"> Riding Data: Trough to Crest </h2>
