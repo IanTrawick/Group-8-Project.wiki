@@ -6,7 +6,7 @@
 * The goals of DataTrough are to provide automated data analytics solutions using machine learning to smaller businesses that will enable them to make
 informed decisions based on their data.
 
-* This will help these businesses improve their operational efficiency and optimize their sales and marketing strategies.
+* Help these businesses improve their operational efficiency and optimize their sales and marketing strategies.
 
 ## Where did the idea come from? 
 Many smaller businesses are not able to afford their own set of data scientists, yet, in the modern world, data analytics are essential for growth, success, and adaptation in a rapidly-changing market environment, especially for growing companies.
